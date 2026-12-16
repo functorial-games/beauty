@@ -1,7 +1,7 @@
 name: Moving face structural acceptance
 on:
   push:
-    branches: [main, facial-mask]
+    branches: [beauty, facial-mask]
   pull_request:
 jobs:
   anatomy-and-deformation:
